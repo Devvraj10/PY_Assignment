@@ -16,17 +16,6 @@ This folder contains beginner-friendly Python solutions for the coding/practical
 10. `Assignment_7/Q10_Return_Statements.py`
 
 ## Assignment 8 – Modules and Indentation
-Only the practical question is included in GitHub. The remaining theory-based questions are intentionally left for handwritten notebook notes.
+Contains example-only Python files for the assignment questions. Theory explanations are not included.
 
-### Practical file
-- `Assignment_8/Q1_Create_And_Use_Module.py` – Imports and uses functions from a user-defined module.
-- `Assignment_8/calculator.py` – The user-defined module imported by Question 1.
-
-### How to run Assignment 8
-Open a terminal inside the `Assignment_8` folder and run:
-
-```bash
-python Q1_Create_And_Use_Module.py
-```
-
-Keep both Python files in the same folder.
+Open [Assignment 8](Assignment_8/) to view and run the examples.
