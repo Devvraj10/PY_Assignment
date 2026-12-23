@@ -1,6 +1,6 @@
 # Python Assignment Repository
 
-## Question Set 7 – Functions and Variables
+## Assignment 7 – Functions and Variables
 
 This folder contains beginner-friendly Python solutions for all 10 questions. Each question is saved in a separate `.py` file with comments and expected output.
 
@@ -22,7 +22,7 @@ This folder contains beginner-friendly Python solutions for all 10 questions. Ea
 Open a terminal in the repository and run an individual file:
 
 ```bash
-python Question_Set_7/Q1_Local_Global_Variables.py
+python Assignment_7/Q1_Local_Global_Variables.py
 ```
 
 Replace the filename with any other question file to run that solution.
