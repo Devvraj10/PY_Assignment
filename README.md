@@ -1,28 +1,32 @@
 # Python Assignment Repository
 
 ## Assignment 7 – Functions and Variables
-
-This folder contains beginner-friendly Python solutions for all 10 questions. Each question is saved in a separate `.py` file with comments and expected output.
+This folder contains beginner-friendly Python solutions for the coding/practical questions. Theory answers are maintained in the notebook.
 
 ### Files
+1. `Assignment_7/Q1_Local_Global_Variables.py`
+2. `Assignment_7/Q2_Avoid_Global_Variables.py`
+3. `Assignment_7/Q3_Global_Keyword.py`
+4. `Assignment_7/Q4_Name_Variable.py`
+5. `Assignment_7/Q5_Main_Execution.py`
+6. `Assignment_7/Q6_Return_Function.py`
+7. `Assignment_7/Q7_Python_Modules.py`
+8. `Assignment_7/Q8_Name_Behaviour.py`
+9. `Assignment_7/Q9_Main_Condition.py`
+10. `Assignment_7/Q10_Return_Statements.py`
 
-1. `Q1_Local_Global_Variables.py` – Local and global variables
-2. `Q2_Avoid_Global_Variables.py` – Why excessive global variables should be avoided
-3. `Q3_Global_Keyword.py` – The `global` keyword
-4. `Q4_Name_Variable.py` – The special `__name__` variable
-5. `Q5_Main_Execution.py` – Meaning of `__main__`
-6. `Q6_Return_Function.py` – Returning a function from another function
-7. `Q7_Python_Modules.py` – Modules and functions
-8. `Q8_Name_Behaviour.py` – How `__name__` changes when run or imported
-9. `Q9_Main_Condition.py` – The `if __name__ == "__main__":` condition
-10. `Q10_Return_Statements.py` – Different return statements
+## Assignment 8 – Modules and Indentation
+Only the practical question is included in GitHub. The remaining theory-based questions are intentionally left for handwritten notebook notes.
 
-### How to run
+### Practical file
+- `Assignment_8/Q1_Create_And_Use_Module.py` – Imports and uses functions from a user-defined module.
+- `Assignment_8/calculator.py` – The user-defined module imported by Question 1.
 
-Open a terminal in the repository and run an individual file:
+### How to run Assignment 8
+Open a terminal inside the `Assignment_8` folder and run:
 
 ```bash
-python Assignment_7/Q1_Local_Global_Variables.py
+python Q1_Create_And_Use_Module.py
 ```
 
-Replace the filename with any other question file to run that solution.
+Keep both Python files in the same folder.
