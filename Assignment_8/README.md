@@ -16,6 +16,10 @@ This folder contains Python examples for the questions in Assignment 8. The exam
 - `Q9_Top_Level_Print_Example.py` and `Q9_sample_module.py` – Demonstrate top-level print statements during import.
 - `Q10_Modules_Project_Example.py`, `Q10_account.py`, and `Q10_transactions.py` – Demonstrate splitting a project into modules.
 
+## Expected outputs
+
+See [EXPECTED_OUTPUTS.md](EXPECTED_OUTPUTS.md) for the output of each example.
+
 ## Run an example
 
 Open a terminal in this folder and run a file, for example:
