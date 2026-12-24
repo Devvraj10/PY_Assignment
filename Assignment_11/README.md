@@ -1,6 +1,5 @@
 # Python Programming - Assignment 11
-
-This folder contains five beginner-friendly Python programs using loops and number operations.
+Python programs using loops and number operations.
 
 ## Programs
 
@@ -10,4 +9,3 @@ This folder contains five beginner-friendly Python programs using loops and numb
 4. **Q4_Reverse_Number.py** - Reverses a number.
 5. **Q5_Check_Palindrome.py** - Checks whether a number is a palindrome.
 
-Run each Python file separately.
