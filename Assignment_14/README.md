@@ -14,9 +14,4 @@
 9. **Q9_Multiplication.py** - Returns the multiplication of two numbers.
 10. **Q10_Largest_Of_Three_Numbers.py** - Returns the largest of three numbers.
 
-
-```bash
-python Q1_Square.py
-```
-
-See [EXPECTED_OUTPUTS.md](EXPECTED_OUTPUTS.md) for sample inputs and outputs.
+See [EXPECTED_OUTPUTS.md](EXPECTED_OUTPUTS.md) inputs and outputs.
