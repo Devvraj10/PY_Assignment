@@ -1,0 +1,7 @@
+# Q3. Return the maximum of two numbers using a lambda function.
+
+maximum = lambda a, b: a if a > b else b
+
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+print("Maximum:", maximum(num1, num2))
