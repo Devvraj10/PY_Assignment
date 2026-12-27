@@ -1,6 +1,5 @@
 # Python Programming - Assignment 14
-
-This assignment contains ten beginner-friendly Python programs using **lambda functions**.
+ Python programs using **lambda functions**.
 
 ## Programs
 
@@ -15,9 +14,6 @@ This assignment contains ten beginner-friendly Python programs using **lambda fu
 9. **Q9_Multiplication.py** - Returns the multiplication of two numbers.
 10. **Q10_Largest_Of_Three_Numbers.py** - Returns the largest of three numbers.
 
-## How to Run
-
-Run each Python file separately:
 
 ```bash
 python Q1_Square.py
