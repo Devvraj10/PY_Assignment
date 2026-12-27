@@ -1,6 +1,4 @@
-# Expected Outputs - Assignment 14
-
-The following are sample runs for each program.
+# Outputs - Assignment 14
 
 ## Q1 - Square
 
