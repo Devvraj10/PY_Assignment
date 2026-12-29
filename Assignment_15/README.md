@@ -15,4 +15,4 @@ Python programs using **lambda functions** with `map()`, `filter()`, and `reduce
 9. **Q9_Product_Using_Reduce.py** - Calculates the product of all elements using `reduce()`.
 10. **Q10_Count_Even_Numbers.py** - Counts even numbers using `filter()`.
 
-See [EXPECTED_OUTPUTS.md](EXPECTED_OUTPUTS.md) for sample inputs and outputs.
+[OUTPUTS.md](EXPECTED_OUTPUTS.md)
