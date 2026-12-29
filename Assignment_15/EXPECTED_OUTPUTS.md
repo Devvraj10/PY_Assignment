@@ -1,4 +1,4 @@
-# Expected Outputs - Assignment 15
+# Outputs - Assignment 15
 
 ## Q1 - Squares Using Map
 
